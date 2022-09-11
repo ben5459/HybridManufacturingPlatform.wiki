@@ -1,11 +1,21 @@
 I've never tried using a github wiki before, let's see how this goes.....
 
 
+
 ## Before you start:
 [Prerequired Competencies](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Prerequired-Competencies)
 
+[Setting Expectations](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Setting-Expectations)
+
+[Early Decisions](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Early-Decisions)
+
 ## System Layout:
+[System Hierarchy](https://github.com/ben5459/HybridManufacturingPlatform/wiki/System-Hierarchy)
+
 [Tool Naming Convention](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Tool-Naming-Convention)
+
+## Sourcing 
+[Sourcing](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Sourcing)
 
 ## Building:
 ### ATC 
