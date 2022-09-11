@@ -46,3 +46,5 @@ I've never tried using a github wiki before, let's see how this goes.....
 [Troubleshooting](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Troubleshooting)
 
 [Known Issues (Opportunities)](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Known-Issues-(Opportunities))
+
+Have questions? Building your own? [Join the Discord!](https://discord.gg/NDppsd4K)
