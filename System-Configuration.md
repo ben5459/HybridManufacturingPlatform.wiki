@@ -1,6 +1,6 @@
 ## Printer.cfg
 
-```
+```Shell
 [delayed_gcode _INIT]
 initial_duration: 1
 gcode:
@@ -32,7 +32,7 @@ gcode:
 ***
 
 ## Probe_QGL.cfg
-```
+```Shell
 [quad_gantry_level]
 
 points:
@@ -44,7 +44,7 @@ points:
 ***
 
 ## Stepper.cfg
-```
+```Shell
 [stepper_x]
 position_endstop: 306
 position_min: 0`
@@ -59,7 +59,7 @@ position_max: 339
 ***
 
 ## Z_Calibration.cfg
-```
+```Shell
 [z_calibration]
 nozzle_xy_position: 201.5,334.5
 switch_xy_position: 201.5,295 
@@ -69,7 +69,7 @@ bed_xy_position: 129.5, 174.5
 ***
 
 ## Moonraker.conf
-```
+```Shell
 [update_manager client klipper_toolchanger]
 type: git_repo
 #primary_branch: tool-detect
