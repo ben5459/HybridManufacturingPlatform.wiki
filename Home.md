@@ -19,20 +19,42 @@ I've never tried using a github wiki before, let's see how this goes.....
 
 ## Building:
 ### ATC 
+<details><summary>CLICK ME</summary>
+<p>
+
 #### BOM:
+
 #### Assembly:
-- Hardware 
-- Electronics 
+- Hardware
+- Electronics
+
+</p>
+</details>
+
 ### Frame
+<details><summary>CLICK ME</summary>
+<p>
+
 #### BOM:
+
 #### Assembly:
 - Hardware
 - Electronics
+</p>
+</details>
+
 ### Toolhead:
+<details><summary>CLICK ME</summary>
+<p>
+
 #### BOM:
+
 #### Assembly:
 - Hardware
 - Electronics
+</p>
+</details>
+
 
 [Electronics](https://github.com/ben5459/HybridManufacturingPlatform/wiki/Electronics)
 
